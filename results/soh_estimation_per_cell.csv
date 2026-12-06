@@ -1,0 +1,13 @@
+model,test cell,RMSE (% SOH),MAE (% SOH)
+linear regression,B0005,1.81,1.54
+linear regression,B0006,5.87,5.64
+linear regression,B0007,1.02,0.78
+linear regression,B0018,4.67,4.45
+gradient boosting,B0005,2.66,1.78
+gradient boosting,B0006,4.89,4.46
+gradient boosting,B0007,1.86,1.51
+gradient boosting,B0018,3.25,2.99
+MLP (32-16),B0005,4.66,3.34
+MLP (32-16),B0006,16.27,13.03
+MLP (32-16),B0007,5.54,4.36
+MLP (32-16),B0018,16.43,13.07

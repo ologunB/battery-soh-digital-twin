@@ -1,0 +1,13 @@
+cell,model,20-cycle-ahead RMSE (% SOH),EOL predicted at cycle 60,true EOL (SOH<70 %)
+B0005,linear trend (data only),2.871,200,125.0
+B0005,physics shape only,3.778,345,125.0
+B0005,hybrid twin (physics + correction),2.825,166,125.0
+B0006,linear trend (data only),4.031,102,109.0
+B0006,physics shape only,3.836,132,109.0
+B0006,hybrid twin (physics + correction),4.071,98,109.0
+B0007,linear trend (data only),2.362,200,
+B0007,physics shape only,2.994,347,
+B0007,hybrid twin (physics + correction),2.459,164,
+B0018,linear trend (data only),2.968,99,97.0
+B0018,physics shape only,2.368,124,97.0
+B0018,hybrid twin (physics + correction),2.777,114,97.0
