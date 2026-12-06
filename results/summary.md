@@ -6,9 +6,9 @@ Data: NASA PCoE cells B0005, B0006, B0007, B0018 -- 636 discharge cycles.
 
 | model | RMSE (% SOH) | MAE (% SOH) |
 |---|---|---|
-| MLP (32-16) | 10.73 | 8.45 |
-| gradient boosting | 3.16 | 2.68 |
-| linear regression | 3.34 | 3.1 |
+| MLP (32-16) | 10.39 | 8.31 |
+| gradient boosting | 3.19 | 2.69 |
+| linear regression | 3.35 | 3.1 |
 
 ## 2. PyBaMM physics
 

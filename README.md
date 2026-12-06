@@ -41,9 +41,9 @@ From `python run.py` (see `results/summary.md` and the CSVs).
 
 | model | RMSE (% SOH) | MAE (% SOH) |
 |---|---|---|
-| linear regression | 3.34 | 3.10 |
-| gradient boosting (HistGBR) | 3.16 | 2.68 |
-| MLP (32-16) | 10.73 | 8.45 |
+| linear regression | 3.35 | 3.10 |
+| gradient boosting (HistGBR) | 3.19 | 2.69 |
+| MLP (32-16) | 10.39 | 8.31 |
 
 The worst-predicted cell is B0006, the only one that starts above rated capacity (SOH 1.02). The small MLP overfits badly with only three training cells, which is a useful lesson in itself. Tuning it properly is extension 1.
 
