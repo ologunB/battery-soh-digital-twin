@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# downloaded / generated data (never commit datasets)
+data/
+*.mat
+*.part
+
+# ROS 2 build products
+build/
+install/
+log/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
